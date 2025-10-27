@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pemesanan Tiket Film</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Pemesanan Tiket Film</h1>
+    <form id="ticketForm">
+      <label for="nama">Nama Pemesan:</label>
+      <input type="text" id="nama" required>
+
+      <label for="film">Film yang Ingin Ditonton:</label>
+      <select id="film" required>
+        <option value="">-- Pilih Film --</option>
+        <option value="Avengers: Endgame">Avengers: Endgame</option>
+        <option value="Spiderman: No Way Home">Spiderman: No Way Home</option>
+        <option value="Inside Out 2">Inside Out 2</option>
+        <option value="The Batman">The Batman</option>
+      </select>
+
+      <label for="tanggal">Tanggal:</label>
+      <input type="date" id="tanggal" required>
+
+      <label for="jam">Jam Tayang:</label>
+      <select id="jam" required>
+        <option value="">-- Pilih Jam --</option>
+        <option value="10:00">10:00</option>
+        <option value="13:00">13:00</option>
+        <option value="16:00">16:00</option>
+        <option value="19:00">19:00</option>
+        <option value="21:30">21:30</option>
+      </select>
+
+      <button type="submit">Pesan Sekarang</button>
+    </form>
+  </div>
+
+  <div class="ticket hidden" id="ticket">
+    <h2 id="judulKonfirmasi"></h2>
+    <p><strong>Nama:</strong> <span id="outNama"></span></p>
+    <p><strong>Film:</strong> <span id="outFilm"></span></p>
+    <p><strong>Jadwal:</strong> <span id="outJadwal"></span></p>
+    <div id="qrcode"></div>
+    <p class="thanks">Terima kasih telah membeli 🎬🙏</p>
+    <button onclick="window.location.reload()">Pesan Lagi</button>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
